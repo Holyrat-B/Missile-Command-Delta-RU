@@ -1,9 +1,12 @@
 # Missile Command Delta — русская локализация
 
+![Русская локализация Missile Command Delta](screenshots/00_banner.jpg)
+
 Полная любительская локализация игры **Missile Command Delta** на русский язык: текст, имена, названия ракет, шрифты с кириллицей и перерисованные экраны тревоги и вывески бункера.
 
 **Скачать:** [Releases](https://github.com/Holyrat-B/Missile-Command-Delta-RU/releases/latest) → `Missile Command Delta RU Setup.exe`
-**Руководство на Steam:** *(ссылка появится после публикации)*
+
+**Руководство на Steam:** [Полная русская локализация Missile Command Delta](https://steamcommunity.com/sharedfiles/filedetails/?id=3865403721)
 
 ---
 
@@ -24,7 +27,6 @@
 
 ## Скриншоты
 
-![Русская локализация Missile Command Delta](screenshots/00_banner.jpg)
 ![Главное меню](screenshots/01_menu.jpg)
 ![Терминал: программа подготовки командира ПВО](screenshots/02_terminal.jpg)
 ![Коридор бункера: ЗАПАДНОЕ КРЫЛО](screenshots/03_corridor.jpg)
@@ -52,7 +54,7 @@
 | Папка | Что там |
 |---|---|
 | `screenshots/` | 6 файлов: баннер локализации и 5 скриншотов игры |
-| `images/` | перерисованные текстуры (PNG, 2048×2048) |
+| `images/` | перерисованные текстуры (PNG) |
 | `text/` | перевод в JSON: `ru.json`, `itog.json`, глоссарий `terms.json` |
 | `tools/` | скрипты сборки: вставка текста в файлы игры, шрифты, текстуры |
 
